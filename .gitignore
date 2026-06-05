@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+papers/
+
+frequent_questions.csv
+predicted_questions.csv
+frequent_questions.txt
+question_analysis.csv
